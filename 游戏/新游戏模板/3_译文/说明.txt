@@ -1,0 +1,1 @@
+译文本体（jsonl：{"index","jp","zh","char"}）。

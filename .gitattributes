@@ -1,0 +1,12 @@
+# 统一行尾，避免编辑器重存导致全文件 diff
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+# 二进制：不做文本处理
+*.bin binary
+*.001 binary
+*.png binary
+*.ttf binary
+*.ttc binary
+*.db binary

@@ -1,0 +1,1 @@
+放游戏的 *.bin 原包（script.bin / gfx.bin / data.bin 等）。只读，任何处理从它或 4_底版 复制出来做。
